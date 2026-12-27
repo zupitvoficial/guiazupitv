@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080a10">
+  <meta name="description" content="Acesse o ZUPI TV e confira o guia de instalação.">
+  <title>ZUPI TV | Acesse agora</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 18px;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(ellipse at 50% 30%, rgba(214, 48, 32, .18), transparent 48%),
+        linear-gradient(145deg, #111827 0%, #080a10 55%, #160b0b 100%);
+    }
+    main {
+      width: 100%;
+      max-width: 520px;
+      text-align: center;
+      padding: 34px 26px 30px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 22px;
+      background: rgba(10, 13, 22, .82);
+      box-shadow: 0 24px 70px rgba(0,0,0,.45);
+    }
+    .logo {
+      display: block;
+      width: min(100%, 330px);
+      height: auto;
+      margin: 0 auto 18px;
+      object-fit: contain;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(23px, 5vw, 30px);
+      letter-spacing: .3px;
+    }
+    .intro {
+      margin: 0 auto 27px;
+      max-width: 390px;
+      color: #c7ccd6;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .actions {
+      display: grid;
+      gap: 14px;
+    }
+    .button {
+      display: flex;
+      min-height: 58px;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: .35px;
+      transition: transform .18s ease, filter .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .primary {
+      color: #111;
+      background: linear-gradient(100deg, #ffd447, #ff8b24);
+      box-shadow: 0 9px 25px rgba(255, 150, 35, .2);
+    }
+    .secondary {
+      color: #fff;
+      background: linear-gradient(100deg, #d72c25, #f04432);
+      box-shadow: 0 9px 25px rgba(220, 45, 35, .18);
+    }
+    .foot {
+      margin: 24px 0 0;
+      color: #777f8e;
+      font-size: 12px;
+    }
+    @media (max-width: 420px) {
+      main { padding: 26px 18px 24px; }
+      .button { min-height: 55px; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="logo-zupi-tv.webp" alt="ZUPI TV">
+    <h1>Bem-vindo à ZUPI TV!</h1>
+    <p class="intro">Acesse a plataforma ou baixe o guia de instalação para consultar quando precisar.</p>
+
+    <div class="actions">
+      <a class="button primary"
+         href="https://zupitvoficial.github.io/zupitvoficial/"
+         target="_blank" rel="noopener noreferrer">
+        ACESSE O ZUPI TV
+      </a>
+
+      <a class="button secondary"
+         href="guia-instalacao-zupi-tv.pdf"
+         download="Guia-de-Instalacao-ZUPI-TV.pdf">
+        GUIA DE INSTALAÇÃO
+      </a>
+    </div>
+
+    <p class="foot">ZUPI TV • Sua diversão em um só lugar</p>
+  </main>
+</body>
+</html>
